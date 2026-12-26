@@ -75,7 +75,8 @@ def bbox_ranges(bbox, z):
 
 def _archive_path(base: Path, p: Path, tag: str) -> Path:
     rel = p.relative_to(base / "tiles")
-    return ROOT / ".cache_osm" / tag / base.parent.name / rel
+    owner_tag = "root_maps" if base.parent == ROOT else base.parent.name
+    return ROOT / ".cache_osm" / tag / owner_tag / rel
 
 
 def prune_kl_high_zoom():
@@ -105,7 +106,8 @@ def prune_kl_high_zoom():
                     dst = _archive_path(base, f, "kl_highzoom_archive")
                     dst.parent.mkdir(parents=True, exist_ok=True)
                     if dst.exists():
-                        continue
+                        # Never leave source in place when archive target already exists.
+                        dst = dst.with_name(dst.stem + f".dup{moved}_{int(time.time())}" + dst.suffix)
                     os.replace(str(f), str(dst))
                     moved += 1
     print(f"[1] KL z12-z15 moved to archive (outside maps/tiles): {moved} files, {time.time() - t0:.0f}s", flush=True)
@@ -160,7 +162,8 @@ def hardlink_mirror():
 def update_manifest_for(maps_dir: Path, include_cn: bool):
     man_path = maps_dir / "manifest.json"
     man = json.loads(man_path.read_text(encoding="utf-8"))
-    ne = [r for r in man.get("regions", []) if isinstance(r, dict) and r.get("source") != "osm-vector"]
+    ne = [r for r in man.get("regions", []) if isinstance(r, dict) and r.get("source") != "osm-vector"
+          and not str(r.get("name", "")).startswith("kuala-lumpur")]
     osm_regions = json.loads((TOOLS_DIR / "osm_regions.json").read_text(encoding="utf-8"))["regions"]
     entries = [{"name": r["name"], "label": r.get("label", r["name"]), "bbox": r["bbox"],
                 "minzoom": r["minzoom"], "maxzoom": r["maxzoom"], "source": "osm-vector"} for r in osm_regions]
@@ -278,7 +281,7 @@ def build_zips():
         "2. First run: enter your own AMap Web Service Key or click Skip to use offline maps.\r\n"
         "3. Get city street maps for any continent WITHOUT leaving the app:\r\n"
         "   - Click 'Map Packs' on the top bar (or File > Download Map Packs (GitHub)).\r\n"
-        "   - Enter your GitHub owner/repo and click 'Fetch List'.\r\n"
+        "   - The repository is pre-filled and the pack list loads automatically.\r\n"
         "   - Select e.g. GPSStudio-Pack-Europe.zip and click 'Download & Install Selected'.\r\n"
         "   The app downloads it from GitHub Releases and extracts it into maps/ automatically.\r\n"
         "4. Manual install also works: unzip any GPSStudio-Pack-<Continent>.zip into THIS folder\r\n"
@@ -342,9 +345,10 @@ def build_zips():
         "**GPS Studio** (OM system GPS LOG helper) turns raw NMEA `.LOG` GPS tracks into vivid map stories on Windows, "
         "now with modular **continent offline packs** and a **built-in GitHub pack downloader**.\n\n"
         "## What's New\n"
-        "- **In-app GitHub pack downloader**: click **Map Packs** on the top bar (or *File → Download Map Packs (GitHub)*), "
-        "enter the GitHub `owner/repo`, and click **Download & Install Selected**. The app downloads the zip in the background "
-        "with a progress bar, safely extracts only its `maps/` contents into your local `maps/` folder, and refreshes the map immediately.\n"
+        "- **In-app GitHub pack downloader**: click **Map Packs** on the top bar (or *File → Download Map Packs (GitHub)*). "
+        "The repository is pre-filled and the pack list loads automatically — just select a continent and click "
+        "**Download & Install Selected**. The app downloads the zip in the background with a progress bar, safely extracts "
+        "only its `maps/` contents into your local `maps/` folder, and refreshes the map immediately.\n"
         "- **Continent packs, named in English**: Asia (including Beijing, Shanghai, Guangzhou, Shenzhen at **z15**), Europe, "
         "North-America, South-America, Oceania and Africa. Grab only the continents you need.\n"
         f"- **{len(EXPANDED)} expanded full-city metros (z10–z15)** instead of tiny downtown stamps: "
@@ -356,8 +360,8 @@ def build_zips():
         "## Quick Start (Recommended)\n"
         "1. Download and extract **`GPSStudio-Core-win64.zip`** anywhere → open `GPSStudio/GPSStudio.exe`.\n"
         "2. Skip or fill in your AMap key on the welcome screen.\n"
-        "3. Click **Map Packs** → type this repository as `owner/repo` → **Fetch List** → pick continents (e.g. `GPSStudio-Pack-Europe.zip`) "
-        "→ **Download & Install Selected**. Restart not needed.\n\n"
+        "3. Click **Map Packs** → the pack list loads automatically from this repository → pick continents "
+        "(e.g. `GPSStudio-Pack-Europe.zip`) → **Download & Install Selected**. Restart not needed.\n\n"
         "## Manual Install (Optional)\n"
         "Unzip `GPSStudio-Core-win64.zip` first, then unzip any `GPSStudio-Pack-*.zip` directly into the extracted "
         "`GPSStudio/` folder (the one that contains `GPSStudio.exe`), so its `maps/` directory merges into "

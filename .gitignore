@@ -21,8 +21,8 @@ tools/.cache/
 .cache_osm/
 .cache_packs/
 
-# GitHub-release style city packs rebuilt by tools/pack_offline.py (keep index.json only)
-packs/*.zip
+# Legacy per-city packs (superseded by continent packs on GitHub Releases)
+/packs/
 
 # Local user data — never commit keys or personal tracks
 config.json
