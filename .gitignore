@@ -47,3 +47,4 @@ assets/GPSStudio-*.7z
 
 # WorkBuddy app marker
 .wbapp_*.genie
+.verify_release/
