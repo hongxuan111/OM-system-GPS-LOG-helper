@@ -1,0 +1,1311 @@
+{
+  "schema": 1,
+  "name": "GPS Studio Offline Detail Packs",
+  "description": "Per-city street-level (z10-z15) teal-orange PNG tile packs rendered from OpenStreetMap data (ODbL 1.0). Unpack with tools/fetch_packs.py.",
+  "generated": "2026-12-26T10:21:37Z",
+  "base_url": "https://github.com/OWNER/REPO/releases/latest/download/",
+  "source": "OpenStreetMap contributors via OpenFreeMap planet vector tiles",
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+  "license": "ODbL 1.0 (data); MIT (rendering scripts)",
+  "pack_count": 81,
+  "total_tiles": 23830,
+  "total_bytes": 703891430,
+  "packs": [
+    {
+      "name": "amsterdam",
+      "label": "阿姆斯特丹 · Z15",
+      "bbox": [
+        4.839,
+        52.323,
+        4.969,
+        52.413
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-amsterdam.zip",
+      "bytes": 9209613,
+      "tiles": 271,
+      "sha256": "92e0649996f08f1516417790ded8e17d2360967baa87f7cc5873e41ef1d7af52"
+    },
+    {
+      "name": "athens",
+      "label": "雅典 · Z15",
+      "bbox": [
+        23.668,
+        37.939,
+        23.787,
+        38.029
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-athens.zip",
+      "bytes": 8756392,
+      "tiles": 202,
+      "sha256": "391ce2d933a40adc04a3678b8d8b698dea706a7eca4086a65851e87049b8eb3b"
+    },
+    {
+      "name": "auckland",
+      "label": "奥克兰 · Z15",
+      "bbox": [
+        174.693,
+        -36.898,
+        174.833,
+        -36.799
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-auckland.zip",
+      "bytes": 8461985,
+      "tiles": 278,
+      "sha256": "ee2a9ad7c5e06455a00ad1d8fa2ea948f164d6d374f3703080b0a282bdce346b"
+    },
+    {
+      "name": "bali",
+      "label": "巴厘岛 · Z15",
+      "bbox": [
+        115.11,
+        -8.74,
+        115.29,
+        -8.54
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-bali.zip",
+      "bytes": 12980872,
+      "tiles": 489,
+      "sha256": "dce9b029b3dfb7615e8cd463d20c18368e4b738dd2f71cce47647102d69acc15"
+    },
+    {
+      "name": "bangkok",
+      "label": "曼谷 · Z15",
+      "bbox": [
+        100.47,
+        13.71,
+        100.57,
+        13.79
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-bangkok.zip",
+      "bytes": 6866444,
+      "tiles": 169,
+      "sha256": "f759ddc5a4d58ea5d6485785aece88711993a26e9970f937892f4de72bfe528e"
+    },
+    {
+      "name": "barcelona",
+      "label": "巴塞罗那 · Z15",
+      "bbox": [
+        2.104,
+        41.342,
+        2.234,
+        41.432
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-barcelona.zip",
+      "bytes": 7568844,
+      "tiles": 273,
+      "sha256": "c073751b4d45ac73c788de0c8096b053cbe7a9aa0d6412a7103c59bdd0794b24"
+    },
+    {
+      "name": "berlin",
+      "label": "柏林 · Z15",
+      "bbox": [
+        13.315,
+        52.465,
+        13.495,
+        52.575
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-berlin.zip",
+      "bytes": 18634193,
+      "tiles": 497,
+      "sha256": "dcc8f8f99c79723d2e562bede403d8986688e29dc4e0b3412d86a65b063b0b1c"
+    },
+    {
+      "name": "boston",
+      "label": "波士顿 · Z15",
+      "bbox": [
+        -71.114,
+        42.32,
+        -71.004,
+        42.4
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-boston.zip",
+      "bytes": 6556005,
+      "tiles": 206,
+      "sha256": "e2fb67f42eb4bfb644b8c111e2b6770844c72f38af90897c99798452e2a0a951"
+    },
+    {
+      "name": "brisbane",
+      "label": "布里斯班 · Z15",
+      "bbox": [
+        152.96,
+        -27.52,
+        153.09,
+        -27.42
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-brisbane.zip",
+      "bytes": 7750432,
+      "tiles": 228,
+      "sha256": "2d361bedeb69bffbc661716a04e99f6ec869ebd5f1fc61dda7e7e70fb94965b1"
+    },
+    {
+      "name": "budapest",
+      "label": "布达佩斯 · Z15",
+      "bbox": [
+        18.975,
+        47.453,
+        19.105,
+        47.543
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-budapest.zip",
+      "bytes": 10260155,
+      "tiles": 278,
+      "sha256": "4a719df6db14b99082109a8d652bfca00cb95ecacdc554bd1ea2b0865506e5bf"
+    },
+    {
+      "name": "buenos-aires",
+      "label": "布宜诺斯艾利斯 · Z15",
+      "bbox": [
+        -58.452,
+        -34.654,
+        -58.312,
+        -34.554
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-buenos-aires.zip",
+      "bytes": 6217489,
+      "tiles": 314,
+      "sha256": "a9822a8274e773a3ae03205b3539fccf69ec71fcb3574a4b2372718f4c960f85"
+    },
+    {
+      "name": "busan",
+      "label": "釜山 · Z15",
+      "bbox": [
+        129.011,
+        35.13,
+        129.141,
+        35.23
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-busan.zip",
+      "bytes": 6894057,
+      "tiles": 275,
+      "sha256": "0ba75bebf20e7ae171b6116ca7fdc0f32404ea17384ee9b6c8045a26f8843c19"
+    },
+    {
+      "name": "cairo",
+      "label": "开罗 · Z15",
+      "bbox": [
+        31.156,
+        29.984,
+        31.316,
+        30.104
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-cairo.zip",
+      "bytes": 9874236,
+      "tiles": 350,
+      "sha256": "a1232df0141c1f8e10f6787a1c86b4bf6750b63287aae33ca7165f4429997297"
+    },
+    {
+      "name": "cancun",
+      "label": "坎昆 · Z15",
+      "bbox": [
+        -86.912,
+        21.117,
+        -86.791,
+        21.207
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-cancun.zip",
+      "bytes": 3469533,
+      "tiles": 197,
+      "sha256": "ab41fa9f5f498f6e5f2834e901c806da9ffe64f2120f90824dc4f52b24c02c04"
+    },
+    {
+      "name": "cape-town",
+      "label": "开普敦 · Z15",
+      "bbox": [
+        18.334,
+        -33.99,
+        18.514,
+        -33.86
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-cape-town.zip",
+      "bytes": 6375071,
+      "tiles": 399,
+      "sha256": "b18d25278df9e99205b92b9bda2544f29c77330ac1c3d3d341147c86610488bb"
+    },
+    {
+      "name": "cartagena",
+      "label": "卡塔赫纳 · Z15",
+      "bbox": [
+        -75.534,
+        10.346,
+        -75.424,
+        10.436
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-cartagena.zip",
+      "bytes": 3118530,
+      "tiles": 165,
+      "sha256": "ee33b04a368ba87731aa61c3481f67a0173d8df1fe286732d593592980c0730e"
+    },
+    {
+      "name": "chiang-mai",
+      "label": "清迈 · Z15",
+      "bbox": [
+        98.93,
+        18.743,
+        99.04,
+        18.833
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-chiang-mai.zip",
+      "bytes": 5215434,
+      "tiles": 168,
+      "sha256": "c8bd30b971f13975e201b22227b8a8c5dbfb30a7465ca480ed7fdaf1cfc4e117"
+    },
+    {
+      "name": "chicago",
+      "label": "芝加哥 · Z15",
+      "bbox": [
+        -87.695,
+        41.833,
+        -87.565,
+        41.923
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-chicago.zip",
+      "bytes": 6189621,
+      "tiles": 270,
+      "sha256": "081871b0f2665a9998657d25c7d7aa1235f1058cc911f19aeae2c0f8657f1e81"
+    },
+    {
+      "name": "copenhagen",
+      "label": "哥本哈根 · Z15",
+      "bbox": [
+        12.508,
+        55.636,
+        12.628,
+        55.716
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-copenhagen.zip",
+      "bytes": 8855984,
+      "tiles": 263,
+      "sha256": "685d8af1ebeb19564b5394b9302f10fd640ee2bca058f5be3d732578b1cacea3"
+    },
+    {
+      "name": "cusco",
+      "label": "库斯科 · Z15",
+      "bbox": [
+        -72.017,
+        -13.572,
+        -71.918,
+        -13.492
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-cusco.zip",
+      "bytes": 3394095,
+      "tiles": 140,
+      "sha256": "4e4455683443a087757df15287560fb100be5ac1fe03c0dc1539319ef6746ff1"
+    },
+    {
+      "name": "da-nang",
+      "label": "岘港 · Z15",
+      "bbox": [
+        108.132,
+        16.009,
+        108.272,
+        16.099
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-da-nang.zip",
+      "bytes": 3998669,
+      "tiles": 193,
+      "sha256": "fb44c956712276e1bc36b9d1e2d78553f596498c41c9d809eba41323903d8bfc"
+    },
+    {
+      "name": "delhi",
+      "label": "德里 · Z15",
+      "bbox": [
+        77.119,
+        28.539,
+        77.299,
+        28.689
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-delhi.zip",
+      "bytes": 12478971,
+      "tiles": 392,
+      "sha256": "0854ded05bcfa0cfacf0099a0838b222d1cdd871db529595ee7affa9b2c95b56"
+    },
+    {
+      "name": "dubai",
+      "label": "迪拜 · Z15",
+      "bbox": [
+        55.181,
+        25.135,
+        55.361,
+        25.275
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-dubai.zip",
+      "bytes": 9178856,
+      "tiles": 397,
+      "sha256": "c30a1a6f04ca7fe66d70f71badf5222b6749e7c52ca0c52439d76d5fa905ab46"
+    },
+    {
+      "name": "dublin",
+      "label": "都柏林 · Z15",
+      "bbox": [
+        -6.32,
+        53.31,
+        -6.2,
+        53.39
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-dublin.zip",
+      "bytes": 8953432,
+      "tiles": 232,
+      "sha256": "18588efef1a0301b862b0409daaa84b5bf6f12dfc583c233d9f815cec4a45711"
+    },
+    {
+      "name": "dubrovnik",
+      "label": "杜布罗夫尼克 · Z15",
+      "bbox": [
+        18.049,
+        42.616,
+        18.139,
+        42.686
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-dubrovnik.zip",
+      "bytes": 1558325,
+      "tiles": 173,
+      "sha256": "2bdafb5a93de7349db65b631429c86b4bf84fec71696619c51cb26ee6a4a88fd"
+    },
+    {
+      "name": "edinburgh",
+      "label": "爱丁堡 · Z15",
+      "bbox": [
+        -3.243,
+        55.913,
+        -3.133,
+        55.993
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-edinburgh.zip",
+      "bytes": 6826120,
+      "tiles": 236,
+      "sha256": "3d335de23bec84ec5c0d5c30a7494d9c2ca293c36f661ef1cc4cea919a466efc"
+    },
+    {
+      "name": "florence",
+      "label": "佛罗伦萨 · Z15",
+      "bbox": [
+        11.206,
+        43.73,
+        11.306,
+        43.81
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-florence.zip",
+      "bytes": 6556438,
+      "tiles": 204,
+      "sha256": "914b4ef95de903c05a8db538ba20beeab13927087d5ce9f96194d3bc9f663724"
+    },
+    {
+      "name": "fukuoka",
+      "label": "福冈 · Z15",
+      "bbox": [
+        130.342,
+        33.54,
+        130.462,
+        33.64
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-fukuoka.zip",
+      "bytes": 8191554,
+      "tiles": 232,
+      "sha256": "75d0dc5090e6b470c1450d3e26d09663545a318860ba4ab735427ddbee0fb8e9"
+    },
+    {
+      "name": "hanoi",
+      "label": "河内 · Z15",
+      "bbox": [
+        105.794,
+        20.979,
+        105.914,
+        21.079
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-hanoi.zip",
+      "bytes": 7703050,
+      "tiles": 232,
+      "sha256": "965a2e77e629196d3714732fdf2586023603e692601be15858f8e318e54d88e0"
+    },
+    {
+      "name": "ho-chi-minh",
+      "label": "胡志明市 · Z15",
+      "bbox": [
+        106.641,
+        10.727,
+        106.761,
+        10.827
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-ho-chi-minh.zip",
+      "bytes": 5925401,
+      "tiles": 169,
+      "sha256": "54a20440914019ceb8b552c3f2d6007204423a0f37c9d0d603a016f40783fec8"
+    },
+    {
+      "name": "honolulu",
+      "label": "檀香山 · Z15",
+      "bbox": [
+        -157.923,
+        21.267,
+        -157.793,
+        21.347
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-honolulu.zip",
+      "bytes": 3531234,
+      "tiles": 199,
+      "sha256": "9dcf4b47d340274517fb22978bdc051064951e1dac038f620ae04bc6280f4b2b"
+    },
+    {
+      "name": "istanbul",
+      "label": "伊斯坦布尔 · Z15",
+      "bbox": [
+        28.89,
+        40.935,
+        29.09,
+        41.085
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-istanbul.zip",
+      "bytes": 14273597,
+      "tiles": 545,
+      "sha256": "7990c4cf7819d897c852c8881a4f46513aad0b0b96031656a33ad982a26ae9c7"
+    },
+    {
+      "name": "jaipur",
+      "label": "斋浦尔 · Z15",
+      "bbox": [
+        75.727,
+        26.862,
+        75.847,
+        26.962
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-jaipur.zip",
+      "bytes": 6629155,
+      "tiles": 231,
+      "sha256": "d55d06c29fd31c9388843b33c807eb800de6f0b06f4f5ed849fd0bb45907ce04"
+    },
+    {
+      "name": "jakarta",
+      "label": "雅加达 · Z15",
+      "bbox": [
+        106.771,
+        -6.264,
+        106.921,
+        -6.154
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-jakarta.zip",
+      "bytes": 11768933,
+      "tiles": 265,
+      "sha256": "a8b3093a58f83aa75a3bbf03c71fe618a120df99d5a6c2c7ad3175fced77a04d"
+    },
+    {
+      "name": "jerusalem",
+      "label": "耶路撒冷 · Z15",
+      "bbox": [
+        35.169,
+        31.728,
+        35.259,
+        31.808
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-jerusalem.zip",
+      "bytes": 6241188,
+      "tiles": 171,
+      "sha256": "a5ce774ab6974d55f9559c8ce527fd49cc89f3cf9e6b725a3d0075eed06d83bb"
+    },
+    {
+      "name": "kathmandu",
+      "label": "加德满都 · Z15",
+      "bbox": [
+        85.264,
+        27.672,
+        85.384,
+        27.762
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-kathmandu.zip",
+      "bytes": 8235879,
+      "tiles": 202,
+      "sha256": "ebc92cc1a745b9f58b3f28b0a540f5e8d63c6d2c54241661723d894c0595ea1a"
+    },
+    {
+      "name": "kuala-lumpur-detail",
+      "label": "吉隆坡市中心 · 高细节至 Z15",
+      "bbox": [
+        101.46,
+        2.88,
+        101.88,
+        3.25
+      ],
+      "minzoom": 13,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-kuala-lumpur-detail.zip",
+      "bytes": 45861779,
+      "tiles": 1799,
+      "sha256": "1b3cfe3d1527346ba25a2374651d79515618d0f4f5b0e38adf66c58d1bc22706"
+    },
+    {
+      "name": "kuala-lumpur-metro",
+      "label": "吉隆坡 / 巴生谷（马来西亚）· OSM 街道级",
+      "bbox": [
+        100.7,
+        2.45,
+        102.55,
+        3.8
+      ],
+      "minzoom": 7,
+      "maxzoom": 12,
+      "file": "gpsstudio-pack-kuala-lumpur-metro.zip",
+      "bytes": 6564184,
+      "tiles": 529,
+      "sha256": "2e2f4886275c0285797928c25574c92f4d9d53212ce5367eb67d4a52ef6abb01"
+    },
+    {
+      "name": "kyoto",
+      "label": "京都 · Z15",
+      "bbox": [
+        135.713,
+        34.962,
+        135.823,
+        35.062
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-kyoto.zip",
+      "bytes": 7087893,
+      "tiles": 196,
+      "sha256": "bf918b850ecd893e12c4ed3166ce7b85015b4b07b5c3d2eaf5bfdf7c1dc56bde"
+    },
+    {
+      "name": "las-vegas",
+      "label": "拉斯维加斯 · Z15",
+      "bbox": [
+        -115.21,
+        36.115,
+        -115.07,
+        36.225
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-las-vegas.zip",
+      "bytes": 9052741,
+      "tiles": 305,
+      "sha256": "4c7536fcef19638412cefe5bf085bdbcaaa1205b2d16aefa82558d62a6ebccf6"
+    },
+    {
+      "name": "lima",
+      "label": "利马 · Z15",
+      "bbox": [
+        -77.108,
+        -12.101,
+        -76.978,
+        -11.991
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-lima.zip",
+      "bytes": 8019667,
+      "tiles": 238,
+      "sha256": "f31fed1c43db79eeaabc9b3e8f24a96ca57c4999f6d41c9ac12774cc301084b1"
+    },
+    {
+      "name": "lisbon",
+      "label": "里斯本 · Z15",
+      "bbox": [
+        -9.194,
+        38.677,
+        -9.084,
+        38.767
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-lisbon.zip",
+      "bytes": 4932544,
+      "tiles": 208,
+      "sha256": "b8edf9fdbb09bcde2910dd71a4ec52fbe378125271f027332e2d082cf6bd5ed5"
+    },
+    {
+      "name": "london",
+      "label": "伦敦 · Z15",
+      "bbox": [
+        -0.18,
+        51.48,
+        -0.04,
+        51.55
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-london.zip",
+      "bytes": 12969038,
+      "tiles": 311,
+      "sha256": "70a19fe230f37f088201aa4b10113b55fe15f55281633a3beef9301f5253a2db"
+    },
+    {
+      "name": "los-angeles",
+      "label": "洛杉矶 · Z15",
+      "bbox": [
+        -118.364,
+        33.982,
+        -118.124,
+        34.122
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-los-angeles.zip",
+      "bytes": 21742730,
+      "tiles": 530,
+      "sha256": "475ae0cf9da2d5c16648dcb468ec12b313b539967646a6571080ccaafaad57c4"
+    },
+    {
+      "name": "madrid",
+      "label": "马德里 · Z15",
+      "bbox": [
+        -3.764,
+        40.367,
+        -3.644,
+        40.467
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-madrid.zip",
+      "bytes": 10449147,
+      "tiles": 273,
+      "sha256": "faee405a0b07b366d1624e7105436228b2cd5625d71a3d5ffbb6818ccb805a59"
+    },
+    {
+      "name": "manila",
+      "label": "马尼拉 · Z15",
+      "bbox": [
+        120.924,
+        14.55,
+        121.044,
+        14.65
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-manila.zip",
+      "bytes": 6499421,
+      "tiles": 210,
+      "sha256": "3c3d478f6314eaa522c55e2e89a9e7e6aa7c900f13cc727eb7a8a11b4ebc08c7"
+    },
+    {
+      "name": "marrakech",
+      "label": "马拉喀什 · Z15",
+      "bbox": [
+        -8.036,
+        31.584,
+        -7.926,
+        31.675
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-marrakech.zip",
+      "bytes": 5004305,
+      "tiles": 197,
+      "sha256": "ae59a040d0222ec998b229a52a62ddf88f1d9e10156b174d993476177073caf2"
+    },
+    {
+      "name": "melbourne",
+      "label": "墨尔本 · Z15",
+      "bbox": [
+        144.893,
+        -37.864,
+        145.033,
+        -37.764
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-melbourne.zip",
+      "bytes": 9139314,
+      "tiles": 275,
+      "sha256": "fd8947701cb0ab8ad56c9c95e01d8c2e65ebf66eb261cf8ce165484f3071237d"
+    },
+    {
+      "name": "mexico-city",
+      "label": "墨西哥城 · Z15",
+      "bbox": [
+        -99.208,
+        19.378,
+        -99.058,
+        19.488
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-mexico-city.zip",
+      "bytes": 9423194,
+      "tiles": 268,
+      "sha256": "f5084fb4f7a3de04baa37e2226be37621b752f56a2be4f22fb5c307335cd2e62"
+    },
+    {
+      "name": "miami",
+      "label": "迈阿密 · Z15",
+      "bbox": [
+        -80.262,
+        25.717,
+        -80.122,
+        25.807
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-miami.zip",
+      "bytes": 5217923,
+      "tiles": 243,
+      "sha256": "0d46312b6ecb79c863054f76ad2a22570d2c7ed01fc48a6730dd39b7b2404093"
+    },
+    {
+      "name": "milan",
+      "label": "米兰 · Z15",
+      "bbox": [
+        9.125,
+        45.414,
+        9.255,
+        45.514
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-milan.zip",
+      "bytes": 9837586,
+      "tiles": 273,
+      "sha256": "481ab60459decff0b473389aad17a0f2dda555fa4d7cddab2fead2a200ab2471"
+    },
+    {
+      "name": "moscow",
+      "label": "莫斯科 · Z15",
+      "bbox": [
+        37.527,
+        55.696,
+        37.707,
+        55.816
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-moscow.zip",
+      "bytes": 20645944,
+      "tiles": 606,
+      "sha256": "ab1bbebdf387fc9752e3973ff603386ccf034a186e5334cc41bc4eed746f76da"
+    },
+    {
+      "name": "mumbai",
+      "label": "孟买 · Z15",
+      "bbox": [
+        72.808,
+        19.001,
+        72.948,
+        19.151
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-mumbai.zip",
+      "bytes": 8014033,
+      "tiles": 309,
+      "sha256": "c344eee16228af1501c1160e7f885b05cee8320afa17c448842a33524387e287"
+    },
+    {
+      "name": "munich",
+      "label": "慕尼黑 · Z15",
+      "bbox": [
+        11.517,
+        48.09,
+        11.647,
+        48.18
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-munich.zip",
+      "bytes": 10348094,
+      "tiles": 273,
+      "sha256": "9e0f2169b4d96db444090ba9e46a8e416727def3f668ede13abb3a3d9d4cdf97"
+    },
+    {
+      "name": "nairobi",
+      "label": "内罗毕 · Z15",
+      "bbox": [
+        36.747,
+        -1.347,
+        36.897,
+        -1.237
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-nairobi.zip",
+      "bytes": 8489898,
+      "tiles": 258,
+      "sha256": "fc7209b169a240230a25701a0598b3974b7cc65de50413942f9941286abbfb8b"
+    },
+    {
+      "name": "new-york",
+      "label": "纽约曼哈顿 · Z15",
+      "bbox": [
+        -74.03,
+        40.7,
+        -73.94,
+        40.79
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-new-york.zip",
+      "bytes": 5931138,
+      "tiles": 174,
+      "sha256": "a9bd22470500d313d63963c2411a6d1a2b3508e5bbf2c25fd08a1b9664233713"
+    },
+    {
+      "name": "osaka",
+      "label": "大阪 · Z15",
+      "bbox": [
+        135.437,
+        34.639,
+        135.567,
+        34.749
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-osaka.zip",
+      "bytes": 11602093,
+      "tiles": 275,
+      "sha256": "11eae22f62cd160bfb476c7432fafe4c497b3044e4cde507166cf2fe5b1b109d"
+    },
+    {
+      "name": "paris",
+      "label": "巴黎 · Z15",
+      "bbox": [
+        2.27,
+        48.82,
+        2.39,
+        48.9
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-paris.zip",
+      "bytes": 10399892,
+      "tiles": 235,
+      "sha256": "7d153933ccc628a0956addcbb3d2c7f185e36711a8071acd95323ef75d59b487"
+    },
+    {
+      "name": "penang",
+      "label": "槟城 · Z15",
+      "bbox": [
+        100.274,
+        5.374,
+        100.384,
+        5.454
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-penang.zip",
+      "bytes": 3578499,
+      "tiles": 173,
+      "sha256": "e2ab91a95ebf0e8aea42e48c8c86f13d9e6c9bb8d057311060306b6936af0011"
+    },
+    {
+      "name": "perth",
+      "label": "珀斯 · Z15",
+      "bbox": [
+        115.796,
+        -32.001,
+        115.925,
+        -31.901
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-perth.zip",
+      "bytes": 6017123,
+      "tiles": 202,
+      "sha256": "ea54055ba6b0401c6e041e586b1f04e0bd6474b0defb063cc76fe92df3b82b4d"
+    },
+    {
+      "name": "phuket",
+      "label": "普吉岛 · Z15",
+      "bbox": [
+        98.285,
+        7.825,
+        98.435,
+        7.955
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-phuket.zip",
+      "bytes": 5602332,
+      "tiles": 268,
+      "sha256": "71bf4f4c2625ce7de93c1305a4b31cb553c581a9af769dd0696872a8143feee2"
+    },
+    {
+      "name": "prague",
+      "label": "布拉格 · Z15",
+      "bbox": [
+        14.378,
+        50.03,
+        14.498,
+        50.12
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-prague.zip",
+      "bytes": 8566693,
+      "tiles": 234,
+      "sha256": "a5389abfc216478b9b0d9012cf8437ac1962c05621a9c4a445231ae140ac9a90"
+    },
+    {
+      "name": "queenstown",
+      "label": "皇后镇 · Z15",
+      "bbox": [
+        168.608,
+        -45.071,
+        168.718,
+        -44.991
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-queenstown.zip",
+      "bytes": 1619701,
+      "tiles": 202,
+      "sha256": "4710e3d64fed58c4fe6c29a5e81caa59b7a657ad004ca68651518d81c3a5c775"
+    },
+    {
+      "name": "reykjavik",
+      "label": "雷克雅未克 · Z15",
+      "bbox": [
+        -22.003,
+        64.112,
+        -21.883,
+        64.182
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-reykjavik.zip",
+      "bytes": 3991649,
+      "tiles": 311,
+      "sha256": "8da740e591fb266671da005f9991a75c8264d9b246a6c7e6dd067dbd9933cd0d"
+    },
+    {
+      "name": "rio-de-janeiro",
+      "label": "里约热内卢 · Z15",
+      "bbox": [
+        -43.248,
+        -23.0,
+        -43.098,
+        -22.86
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-rio-de-janeiro.zip",
+      "bytes": 6008845,
+      "tiles": 362,
+      "sha256": "2cc4fea7ea41087ad07a8468eeb2bbc9f0c0858fc4402687f3428590b30d3689"
+    },
+    {
+      "name": "rome",
+      "label": "罗马 · Z15",
+      "bbox": [
+        12.421,
+        41.843,
+        12.571,
+        41.963
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-rome.zip",
+      "bytes": 12398649,
+      "tiles": 351,
+      "sha256": "bac117acf6c647335f3831c7af7398e744904e8082cedfef72a84ecb8b67313d"
+    },
+    {
+      "name": "san-francisco",
+      "label": "旧金山 · Z15",
+      "bbox": [
+        -122.479,
+        37.73,
+        -122.359,
+        37.82
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-san-francisco.zip",
+      "bytes": 6134310,
+      "tiles": 228,
+      "sha256": "2497a2685c00a4243ca98e2618f80def9e2ca05d7476d04efe0824cfca347f76"
+    },
+    {
+      "name": "santorini",
+      "label": "圣托里尼 · Z15",
+      "bbox": [
+        25.402,
+        36.358,
+        25.521,
+        36.428
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-santorini.zip",
+      "bytes": 1562675,
+      "tiles": 166,
+      "sha256": "8070cb86605b71a9c150207abc34e947bf974cea53bd2373a691201c9dfa7da6"
+    },
+    {
+      "name": "sao-paulo",
+      "label": "圣保罗 · Z15",
+      "bbox": [
+        -46.703,
+        -23.605,
+        -46.563,
+        -23.495
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-sao-paulo.zip",
+      "bytes": 11478466,
+      "tiles": 273,
+      "sha256": "1443698193298f5e79ec820e2aa52bdf4515d56cb31cc06bdf3f44f1e8807ada"
+    },
+    {
+      "name": "sapporo",
+      "label": "札幌 · Z15",
+      "bbox": [
+        141.29,
+        43.017,
+        141.419,
+        43.107
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-sapporo.zip",
+      "bytes": 11345546,
+      "tiles": 275,
+      "sha256": "8a8ad1431270ac4a9f3c7d0a013afb9d573f268e8c22ae08eb04a48be63c0354"
+    },
+    {
+      "name": "seoul",
+      "label": "首尔 · Z15",
+      "bbox": [
+        126.903,
+        37.506,
+        127.053,
+        37.627
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-seoul.zip",
+      "bytes": 12546779,
+      "tiles": 360,
+      "sha256": "188c0bcbf1da4ffda78815f2eb35fc9a491d1cc455409a3db404518657f7c225"
+    },
+    {
+      "name": "siem-reap",
+      "label": "暹粒 · Z15",
+      "bbox": [
+        103.775,
+        13.312,
+        103.915,
+        13.422
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-siem-reap.zip",
+      "bytes": 5135353,
+      "tiles": 270,
+      "sha256": "3e6b068295628fd2dd17c4856dc08f73e840582d09a445d72187328de6d4d52e"
+    },
+    {
+      "name": "singapore",
+      "label": "新加坡 · Z15",
+      "bbox": [
+        103.78,
+        1.25,
+        103.92,
+        1.36
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-singapore.zip",
+      "bytes": 5942504,
+      "tiles": 231,
+      "sha256": "796dfae95cf70ff8ea4a4bd82463c9b349306a0412b3088ba2ebd6c55a02ba1a"
+    },
+    {
+      "name": "st-petersburg",
+      "label": "圣彼得堡 · Z15",
+      "bbox": [
+        30.271,
+        59.876,
+        30.451,
+        59.986
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-st-petersburg.zip",
+      "bytes": 17379785,
+      "tiles": 545,
+      "sha256": "f8d3cf7cbccb5d76c945a5e1b5d747508b76a8f7cc63db947a193fb72ed26aca"
+    },
+    {
+      "name": "stockholm",
+      "label": "斯德哥尔摩 · Z15",
+      "bbox": [
+        17.994,
+        59.279,
+        18.144,
+        59.379
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-stockholm.zip",
+      "bytes": 12950830,
+      "tiles": 439,
+      "sha256": "9e289dac9f7396c782d2a542e59b4d7bc517c7460f118973298a39e150f5c825"
+    },
+    {
+      "name": "sydney",
+      "label": "悉尼 · Z15",
+      "bbox": [
+        151.17,
+        -33.9,
+        151.25,
+        -33.84
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-sydney.zip",
+      "bytes": 3721128,
+      "tiles": 116,
+      "sha256": "62ce365ac0cf1f600452b2ec134e17c500f53082695c7ff111d04feb27f5c813"
+    },
+    {
+      "name": "tokyo",
+      "label": "东京都心 · Z15",
+      "bbox": [
+        139.68,
+        35.64,
+        139.8,
+        35.73
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-tokyo.zip",
+      "bytes": 10533571,
+      "tiles": 229,
+      "sha256": "280ff83fed129604d8a4b67dc1292285be6d5eb66c4188d9d6951ee507be0372"
+    },
+    {
+      "name": "toronto",
+      "label": "多伦多 · Z15",
+      "bbox": [
+        -79.453,
+        43.608,
+        -79.313,
+        43.698
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-toronto.zip",
+      "bytes": 7283293,
+      "tiles": 267,
+      "sha256": "ec7c15746994c18e1ab20adfb1e9419936409e96632493c7eef2f49ad287e951"
+    },
+    {
+      "name": "vancouver",
+      "label": "温哥华 · Z15",
+      "bbox": [
+        -123.191,
+        49.238,
+        -123.051,
+        49.328
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-vancouver.zip",
+      "bytes": 8149397,
+      "tiles": 309,
+      "sha256": "cce457ccea7393287ae6328fe9f874152f3ddda7f0d87ac4523738b3cb5f38ad"
+    },
+    {
+      "name": "venice",
+      "label": "威尼斯 · Z15",
+      "bbox": [
+        12.265,
+        45.406,
+        12.366,
+        45.476
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-venice.zip",
+      "bytes": 2072898,
+      "tiles": 169,
+      "sha256": "606c0f0d2b4d469989cdae4565f87a72c6eb7526b0ccb6ecc4779eacd4cf9e4a"
+    },
+    {
+      "name": "vienna",
+      "label": "维也纳 · Z15",
+      "bbox": [
+        16.299,
+        48.158,
+        16.449,
+        48.258
+      ],
+      "minzoom": 10,
+      "maxzoom": 15,
+      "file": "gpsstudio-pack-vienna.zip",
+      "bytes": 13939059,
+      "tiles": 360,
+      "sha256": "f507524b8d448d68572ec111dd1003dc2ce393bd8eac23d08fb75503235ebd74"
+    }
+  ]
+}

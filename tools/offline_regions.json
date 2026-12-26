@@ -1,0 +1,19 @@
+{
+  "_comment": "Regional high-zoom offline detail. bbox = [west, south, east, north]. Mainland-China regions are intentionally not listed: China map display must come from the licensed AMap service.",
+  "regions": [
+    {
+      "name": "malaysia-overview",
+      "label": "马来西亚及周边（区域总览）",
+      "bbox": [98.5, 0.2, 119.8, 8.0],
+      "minzoom": 6,
+      "maxzoom": 9
+    },
+    {
+      "name": "kuala-lumpur",
+      "label": "吉隆坡 / 雪兰莪（马来西亚）",
+      "bbox": [100.7, 2.45, 102.55, 3.8],
+      "minzoom": 6,
+      "maxzoom": 12
+    }
+  ]
+}

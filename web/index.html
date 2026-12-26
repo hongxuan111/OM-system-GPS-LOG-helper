@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPS Studio · 网页版 — 拖入 .LOG 生成高德轨迹地图</title>
+<meta name="description" content="GPS Studio 网页版：在浏览器里拖入 NMEA 0183 .LOG 日志，本机解析并叠加到高德地图上；支持按速度着色、时间断档、海拔剖面，日系青橙配色。">
+<link rel="icon" href="assets/icon.ico">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="assets/logo.png" alt="GPS Studio 标志">
+      <div class="brand-text">
+        <h1>GPS Studio <span class="ver">网页版</span></h1>
+        <p>NMEA 0183 日志解析 · 高德地图轨迹可视化 · 文件只在本机浏览器解析，不会上传</p>
+      </div>
+    </div>
+    <div class="kpis" aria-label="汇总指标">
+      <div class="kpi"><b id="kpiTracks">0</b><span>轨迹（条）</span></div>
+      <div class="kpi"><b id="kpiKm">0</b><span>总里程（km）</span></div>
+      <div class="kpi"><b id="kpiPts">0</b><span>定位点</span></div>
+      <div class="kpi"><b id="kpiMode">—</b><span>车行 / 步行（km）</span></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <section class="card dropzone" id="dropzone" tabindex="0" aria-label="拖入或选择 .LOG 文件">
+        <img class="dz-logo" src="assets/logo.png" alt="">
+        <b>把 .LOG 文件拖到这里</b>
+        <span>可一次拖入或选择多个文件，全程本机解析，不上传</span>
+        <div class="dz-actions">
+          <button class="btn primary" id="btnPick" type="button">选择 .LOG 文件</button>
+          <button class="btn ghost" id="btnDemo" type="button">加载演示日志</button>
+        </div>
+        <input type="file" id="fileInput" accept=".LOG,.log,.txt" multiple hidden>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>轨迹列表</h2>
+          <button class="link-btn" id="btnClear" type="button" title="移除本页全部轨迹">清空</button>
+        </div>
+        <div class="chips" id="regionChips" role="tablist" aria-label="区域筛选">
+          <button class="chip active" data-region="all" type="button">全部</button>
+          <button class="chip" data-region="china" type="button">中国境内</button>
+          <button class="chip" data-region="abroad" type="button">境外</button>
+        </div>
+        <div class="track-list" id="trackList"></div>
+        <div class="empty-hint" id="emptyHint">还没有轨迹。<br>拖入 .LOG 文件，或点上方「加载演示日志」。</div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>轨迹详情</h2>
+          <span class="muted ellipsis" id="detailName">—</span>
+        </div>
+        <dl class="detail" id="detailGrid"></dl>
+      </section>
+    </aside>
+
+    <main class="stage">
+      <div class="toolbar">
+        <div class="seg" role="tablist" aria-label="视图切换">
+          <button class="seg-btn active" id="tabMap" type="button">高德地图</button>
+          <button class="seg-btn" id="tabPlan" type="button">坐标预览</button>
+        </div>
+        <label class="check"><input type="checkbox" id="optSpeed" checked><span>按速度着色</span></label>
+        <label class="check"><input type="checkbox" id="optEnds" checked><span>起终点标记</span></label>
+        <button class="btn ghost small" id="btnFit" type="button">适应全部轨迹</button>
+        <span class="status" id="status">高德地图准备中…</span>
+      </div>
+
+      <div class="map-wrap">
+        <div id="map" aria-label="高德地图轨迹"></div>
+        <div id="planWrap" hidden><canvas id="planCanvas"></canvas></div>
+        <div class="map-notice" id="mapNotice" hidden></div>
+        <div class="legend" id="legend"></div>
+        <div class="attribution">底图 © 高德地图 · 中国境内 WGS-84 → GCJ-02 偏移校正 · 境外保持 WGS-84 · 灰色虚线为 &gt;3 分钟时间断档</div>
+      </div>
+
+      <section class="profile-panel">
+        <div class="card-head">
+          <h2>海拔 / 速度剖面</h2>
+          <span class="muted" id="profSub">选择左侧轨迹查看详细剖面</span>
+        </div>
+        <canvas id="profile"></canvas>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<div class="drop-veil" id="dropVeil" hidden>
+  <div class="drop-veil-box">
+    <b>松开鼠标，开始解析 .LOG</b>
+    <span>轨迹只在本机浏览器中计算，不会上传</span>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/parser.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

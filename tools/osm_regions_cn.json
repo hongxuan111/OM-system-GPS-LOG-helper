@@ -1,0 +1,10 @@
+{
+  "_comment": "中国一线城市街道级离线区域（纯离线模式用）。bbox = [west, south, east, north]。数据来自 OpenFreeMap 矢量瓦片（OpenStreetMap，ODbL 1.0），WGS-84 坐标系：纯离线模式下境内轨迹不做 GCJ-02 偏移，与瓦片直接对齐。本文件仅供 tools/build_osm_detail.py --regions-file 使用，不影响主仓库地图包（主仓库中国境内始终走高德在线底图）。",
+  "source": "OpenFreeMap planet vector tiles (OpenStreetMap data, ODbL 1.0)",
+  "regions": [
+    {"name": "beijing", "label": "北京", "bbox": [116.15, 39.70, 116.75, 40.10], "minzoom": 10, "maxzoom": 15},
+    {"name": "shanghai", "label": "上海", "bbox": [121.15, 31.05, 121.90, 31.40], "minzoom": 10, "maxzoom": 15},
+    {"name": "guangzhou", "label": "广州", "bbox": [113.10, 22.95, 113.55, 23.35], "minzoom": 10, "maxzoom": 15},
+    {"name": "shenzhen", "label": "深圳", "bbox": [113.75, 22.45, 114.35, 22.85], "minzoom": 10, "maxzoom": 15}
+  ]
+}

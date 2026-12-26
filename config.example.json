@@ -1,0 +1,6 @@
+{
+  "amap_rest_key": "Please apply for your own AMap Web Service key at https://console.amap.com/ and replace this placeholder",
+  "amap_key": "Please apply for your own AMap JS API key at https://console.amap.com/ and replace this placeholder",
+  "amap_security_code": "Please apply for your own AMap security code (jscode) and replace this placeholder",
+  "auto_open": false
+}

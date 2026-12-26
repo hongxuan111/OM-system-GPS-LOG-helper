@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 hongxuan111
+Copyright (c) 2026 GPS Studio contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Third-party data and services:
+
+* Offline basemap data: Natural Earth (public domain) — https://www.naturalearthdata.com/
+  The generated tiles under maps/ are derived from Natural Earth data and may be
+  freely used, modified and redistributed.
+* Online map tiles: AMap (https://lbs.amap.com/) and Esri World Street Map
+  (https://server.arcgisonline.com/) are queried at runtime and remain subject to
+  their respective terms of service. No map tiles from these services are bundled.
+* Python dependencies (Pillow, requests, PyInstaller, pyshp) keep their own licenses.
